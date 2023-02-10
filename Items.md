@@ -1,0 +1,1 @@
+Seed Ball: A ball made from honey and seeds, you can eat it or use it to tame a specific creature.
