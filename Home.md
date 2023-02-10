@@ -1,1 +1,1 @@
-Hello welcome to the wiki! Its not actually on github but its here (wip wiki link). It is still work in progress so you might have to wait a little.
+Hello Welcome To the Block Creatures Mod Wiki. It is still a work in progress so there might be some errors or unfinished pages.
