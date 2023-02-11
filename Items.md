@@ -2,4 +2,6 @@ Seed Ball: A ball made from honey and seeds, you can eat it or use it to tame a 
 
 ![seedball](https://user-images.githubusercontent.com/85015455/218176502-c0471c48-7cf6-45c8-a9a6-1582e3b65b14.png)![seedball2](https://user-images.githubusercontent.com/85015455/218177619-5b4ec305-d470-424e-a5c9-c21f7890629a.png)
 
-Roasted Sunflower Seeds:
+Roasted Sunflower Seeds: as the name suggests they are roasted sunflower seeds. You get them by putting them in a furnace,smoker, or campfire.
+
+![image](https://user-images.githubusercontent.com/85015455/218233919-cce2e38a-db93-4ef6-9b56-26a16efc109f.png)
