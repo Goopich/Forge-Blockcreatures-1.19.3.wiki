@@ -8,5 +8,5 @@ Roasted Sunflower Seeds: as the name suggests they are roasted sunflower seeds. 
 
 Roasted Pumpkin Seeds:
 
-![image](https://user-images.githubusercontent.com/85015455/218236442-2e54c19f-9380-4bff-8673-b3e4cdd4e705.png)![image](https://user-images.githubusercontent.com/85015455/218236426-87ae72c2-c399-4520-a5db-c1ec2b9a1093.png)
+![image](https://user-images.githubusercontent.com/85015455/218236442-2e54c19f-9380-4bff-8673-b3e4cdd4e705.png)![image](https://user-images.githubusercontent.com/85015455/218236477-c3079a93-8419-4e40-ad85-66eae7b3d25a.png)
 
